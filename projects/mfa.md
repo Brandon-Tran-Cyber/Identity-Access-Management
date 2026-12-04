@@ -19,3 +19,18 @@ Annual internal support $12,000 is separate. Additional licenses, keys, taxes an
 Weeks 1–2 requirements and approval; 3–4 integration and testing; 5 IT pilot; 6 expanded pilot; 7–8 phased rollout; 9 validation and handover. Test emergency access, MFA enforcement, recovery, VPN and application compatibility. Stop rollout for critical application outage, revert affected policies under approval while preserving existing VPN MFA, validate services and notify CAB. Proposed restoration target 30 minutes, not an SLA. No production deployment or realized savings claimed.
 
 Sources: COMP-1309 Assignment 4 Business Case, MFA budget breakdown and downtime/rollback plan.
+
+## Business requirements and change governance
+
+The fictional bank has 3,500 employees and 1,500 contractors. Existing VPN MFA and identity supplier arrangements mean the project is a standardization and integration initiative rather than a greenfield deployment. CAB approval is conditional on licensing, integration and pilot readiness.
+
+## Proposed decision gates
+
+| Gate | Required evidence |
+|---|---|
+| Before configuration | Approved scope, application inventory, licensing assessment |
+| Before pilot | Emergency access tested, rollback documented |
+| Before expansion | Pilot sign-in and recovery results, support readiness |
+| Before closure | Application and VPN verification, documentation and ownership handover |
+
+The case-study downtime estimates are exposure estimates, not guaranteed savings from MFA. A separate licensing decision is required if existing entitlements are insufficient.
